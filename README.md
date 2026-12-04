@@ -42,12 +42,7 @@ Learnify is a fully responsive static landing page built exclusively with **HTML
 
 ## Live Demo (GitHub Pages)
 
-- **Live Site:** [https://dishankhatana.github.io/capstone-Dishan-Khatana-lab5/](https://dishankhatana.github.io/capstone-Dishan-Khatana-lab5/)
+- **Live Site:** 
+- [ https://sakshamsingh26.github.io/Capstone-OnlineLearning-Lab5/ ]
 
-## Screenshots
 
-### Desktop View
-![Desktop Screenshot](images/screenshot-desktop.PNG)
-
-### Mobile View
-![Mobile Screenshot](images/screenshot-mobile.png)
