@@ -1,29 +1,53 @@
-# Capstone – LearnNest (Online Learning Platform)
+# Learnify — Online Learning Platform (Capstone Lab 5)
 
-## Project title & theme
-**LearnNest** – an Online Learning Platform landing page (Theme 1: Online Learning Platform).
+**Student:** Saksham singh
+**Course:** Web Dev  
+**Theme:** Online Learning Platform  
+**Repository:** (https://github.com/sakshamsingh26/Capstone-OnlineLearning-Lab5)
 
-## Sections implemented
-- **Header / Nav** – logo, brand name, internal navigation links, dropdown menu, and a "Skip to main content" link
-- **Hero / Banner** – title, tagline and call-to-action buttons with a slide-in keyframe animation
-- **Courses** – 6 course cards in a CSS Grid, with a visual-only filter sidebar (`<aside>`)
-- **Testimonials** – 3 student reviews
-- **Pricing** – Free, Pro and Team plans
-- **FAQ** – accordion built with `<details>` / `<summary>`
-- **Contact form** – labels, `required` and placeholders
-- **Footer** – contact links, SVG social icons, copyright
+## Project Overview
 
-## Breakpoints & layout techniques
-- Breakpoints: **1400px+** (large desktop), **1024px** (small desktop/tablet), **768px** (tablet, grids become single column and header stacks), **480px** (mobile)
-- Flexbox for header, hero, footer and form; CSS Grid for the card layouts
-- CSS variables in `:root`, relative units (`rem`, `%`), semantic HTML5 (`header`, `nav`, `main`, `section`, `article`, `aside`, `footer`)
-- Hover effects, `transition: all 0.25s ease`, and a keyframe animation on the hero
-- Accessibility: meaningful `alt` text, `aria-label`s, labels on every form field, good contrast, lightweight SVG images
+Learnify is a fully responsive static landing page built exclusively with **HTML5** and **CSS3** (no JavaScript). It demonstrates semantic document structure, modern Flexbox and CSS Grid layouts, custom `:root` design tokens, smooth hover transitions, keyframe animations, and accessible form controls.
 
-## How to open
-1. Download or clone the repository.
-2. Open `index.html` in any browser (double-click it).
-3. Optional GitHub Pages link: `https://<your-username>.github.io/<repo-name>/`
+## Sections Implemented
+
+1. **Header & Navigation (`<header>`, `<nav>`):** Brand logo, course search bar, internal anchor navigation links, Login/Sign Up buttons, and an accessible "Skip to main content" link.
+2. **Hero Banner (`<section>`):** Full-width soft gradient banner featuring an animated headline (`@keyframes fadeSlideUp`), tagline, course search form, and value highlights.
+3. **Popular Categories (`<section>`):** 8 category cards (Development, Design, Business, Languages, Academics, Music, Lifestyle, Science) with inline SVG icons.
+4. **Featured Courses (`<section>`, `<article>`):** Visual filter bar (Level, Price, Certificate) paired with a responsive grid of 6 course cards displaying ratings, instructors, badges, and pricing.
+5. **Impact Statistics (`<aside>`):** Platform metrics banner showcasing learner and course numbers.
+6. **Student Testimonials (`<section>`, `<article>`):** Learner reviews with avatars, star ratings, and quotes.
+7. **Pricing Plans (`<section>`, `<article>`):** Three transparent tiers (Starter, Pro Learner, Teams) with feature lists and call-to-action buttons.
+8. **Contact & Inquiry Form (`<section>`, `<form>`):** Accessible contact form using `<label>`, `required`, and `placeholder` attributes.
+9. **Footer (`<footer>`):** Brand summary, quick navigation links, SVG social icons, and copyright notice.
+
+## Layout Techniques & Responsive Breakpoints
+
+- **CSS Flexbox:** Used for the sticky header, search forms, course card footers, filter toolbar, and button alignment.
+- **CSS Grid:** Used for category cards, featured courses, platform statistics, testimonials, pricing plans, contact layout, and multi-column footer.
+- **CSS Variables (`:root`):** Centralized colors, fonts, spacing, border radii, shadows, and transitions (`all 0.25s ease`).
+- **Breakpoints:**
+  - **Desktop (`>= 1024px`):** Multi-column grids (4-column categories, 3-column courses/testimonials/pricing) and horizontal navigation bar.
+  - **Tablet (`<= 1024px`):** Adaptive 2-column and 3-column card grids with wrapped search bar.
+  - **Mobile / Small Tablet (`<= 768px`):** Single-column grids across all sections and vertically stacked header items.
+  - **Small Mobile (`<= 480px`):** Adjusted root font size, full-width header action buttons, and stacked filter controls.
+
+## How to Run Locally
+
+1. Clone the repository:
+   ```bash
+   git clone (https://github.com/sakshamsingh26/Capstone-OnlineLearning-Lab5.git)
+   ```
+2. Open the project folder and double-click `index.html` (or launch it with the VS Code **Live Server** extension) to view it in any modern browser.
+
+## Live Demo (GitHub Pages)
+
+- **Live Site:** [https://dishankhatana.github.io/capstone-Dishan-Khatana-lab5/](https://dishankhatana.github.io/capstone-Dishan-Khatana-lab5/)
 
 ## Screenshots
-Add `screenshot-desktop.png` and `screenshot-mobile.png` (taken with Chrome's F12 device toolbar) to this folder.
+
+### Desktop View
+![Desktop Screenshot](images/screenshot-desktop.PNG)
+
+### Mobile View
+![Mobile Screenshot](images/screenshot-mobile.png)
